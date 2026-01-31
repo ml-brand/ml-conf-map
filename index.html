@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Карта ML конференций</title>
+  <link rel="stylesheet" href="./assets/styles.css" />
+</head>
+<body>
+  <div id="hud" aria-hidden="true">
+    <div class="hud__title">Карта ML конференций (2025)</div>
+  </div>
+
+  <svg id="map" role="img" aria-label="Схематичная карта мира с точками конференций"></svg>
+  <div id="tooltip" class="tooltip hidden" role="dialog" aria-hidden="true"></div>
+
+  <!-- D3 + TopoJSON (CDN). Никакой сборки/бандлинга не нужно — подходит для GitHub Pages. -->
+  <script src="https://cdn.jsdelivr.net/npm/d3@7"></script>
+  <script src="https://cdn.jsdelivr.net/npm/topojson-client@3"></script>
+  <script src="./assets/main.js"></script>
+</body>
+</html>
